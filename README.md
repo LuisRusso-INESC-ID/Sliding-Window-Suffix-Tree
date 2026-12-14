@@ -1,6 +1,6 @@
 # Sliding window suffix trees
 
-Luís M. S. Russo and Simon J. Puglisi.  Code accompanying the paper
+Luís M. S. Russo.  Code accompanying the paper
 "A pragmatic implementation of sliding window suffix trees".
 
 * `swst.c`, `swst.h`, `swstmain.c` — the implementation presented in the
